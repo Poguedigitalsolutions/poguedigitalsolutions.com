@@ -6,6 +6,8 @@ author: John M Pogue
 date: 2026-11-30
 category: Business Systems
 reading_time: 6 min
+image: img/john-m-pogue-build-your-why-social.jpg
+image_alt: Banner for the article 'Build Your Why: How to Stay Motivated When the Work Gets Hard.' On dark slate, the word BUILD is stamped in red block capitals beside 'your why' in cream lettering, with the subtitle and the author's name, John M Pogue, below. On the right, under a warm shop lamp, an older man's weathered hands guide a child's hands on a wrench at a workbench. The Pogue Digital Solutions, LLC logo sits at the bottom left. PogueDigitalSolutions.com
 keywords: find your why, build your why, how to stay motivated, sense of purpose, if-then plan, implementation intentions, generativity, Start With Why, motivation research
 source: https://www.linkedin.com/pulse/build-your-why-how-stay-motivated-when-work-gets-hard-john-m-pogue-pii0c/
 ---
