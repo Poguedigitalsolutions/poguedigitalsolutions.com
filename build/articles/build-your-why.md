@@ -7,6 +7,7 @@ date: 2026-11-30
 category: Business Systems
 reading_time: 6 min
 keywords: find your why, build your why, how to stay motivated, sense of purpose, if-then plan, implementation intentions, generativity, Start With Why, motivation research
+source: https://www.linkedin.com/pulse/build-your-why-how-stay-motivated-when-work-gets-hard-john-m-pogue-pii0c/
 ---
 
 # Build Your Why: How to Stay Motivated When the Work Gets Hard
