@@ -86,7 +86,7 @@ You build a why in four steps: name it, write it down, attach a plan, and test i
 
 1. **Name it.** Say your reason out loud to another person. This is the part most people call finding your why, and it is what happened in my conversation.
 2. **Write it down.** Use your own words. On a bad day, you can read it again.
-3. **Attach an if-then plan.** An if-then plan is one sentence that ties a set moment to a set action: "If it is 9 a.m. on Tuesday, then I write for 30 minutes."
+3. **Attach an if-then plan.** An if-then plan is one sentence that names a moment ahead of time and the action you will take when it comes. Write one for the hard moment: "If things get difficult and I want to quit, then I read my why and work ten more minutes." Name the moment exactly, because a vague plan adds little.
 4. **Test it.** When a hard week comes, treat it as part of the building. Reword your why if you need to, and keep the plan.
 
 Step 3 has strong research behind it. In 2006, Peter Gollwitzer and Paschal Sheeran [pooled 94 tests](https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f) with more than 8,000 people. If-then plans produced a medium-to-large improvement in reaching goals. The researchers' number for it, called an effect size, was 0.65.
