@@ -69,6 +69,74 @@ def link_ctas(h):
     return h
 
 
+# Free offer shown near the top of every post. One offer for the whole blog: change the copy or
+# the link here and every post updates on the next build. Where it goes (see with_offer):
+#   - a post that opens with "The short answer": right after the short answer and the
+#     "In this article" list;
+#   - any other post: at the end of the opening, just before the first section heading, or after
+#     the first 80 words or so when the opening is very short, very long, or there are no headings.
+# To place it by hand in one post, put the line <!-- offer --> where it should go in the Markdown.
+# A post can opt out with "offer: no" in its front matter. The print view never shows it.
+# data-offer / data-pos feed the cookie-free offer counts on /clicks-admin (see js/site.js).
+OFFER_TOP = '''<aside class="article-offer" aria-label="Free Brand Voice Quick Check">
+  <div>
+    <span class="eyebrow">Free &middot; About 5 minutes</span>
+    <p class="article-offer-title">Take the Brand Voice Quick Check</p>
+    <p>Rate 12 statements and see your score right away, with no account. It shows whether your business sounds the same across people, platforms, and AI tools. Leave your email at the end only if you want the full results sent to you.</p>
+  </div>
+  <a href="brand-voice-quick-check.html" class="btn btn-gold" data-offer="quick-check" data-pos="top">Check Your Brand Voice <span class="btn-arrow">&rarr;</span></a>
+</aside>'''
+OFFER_MARK = re.compile(r"\s*<!--\s*offer\s*-->\s*")
+BLOCK_TAG = re.compile(r"<(/?)(p|ul|ol|li|blockquote|nav|h[1-6]|div|table|pre|aside|figure|section|details)\b[^>]*>")
+
+
+def top_blocks(h):
+    """Split article HTML into its top-level blocks: (tag, opening tag text, start, end)."""
+    blocks, depth, first = [], 0, None
+    for m in BLOCK_TAG.finditer(h):
+        if not m.group(1):
+            if depth == 0:
+                first = m
+            depth += 1
+        elif depth:
+            depth -= 1
+            if depth == 0:
+                blocks.append((first.group(2), first.group(0), first.start(), m.end()))
+    return blocks
+
+
+def with_offer(h, meta):
+    """Place the free offer near the top of the article (rules above OFFER_TOP). It never lands
+    between a paragraph and the list or quote it introduces, or ahead of an affiliate disclosure."""
+    if meta.get("offer", "").lower() in ("no", "none", "off"):
+        return OFFER_MARK.sub("\n", h)
+    if OFFER_MARK.search(h):
+        return OFFER_MARK.sub("\n" + OFFER_TOP + "\n", h, count=1)
+    blocks = top_blocks(h)
+    words = lambda b: len(re.findall(r"\w+", plain(h[b[2]:b[3]]))) if b[0] == "p" else 0
+    at = next((i + 1 for i, b in enumerate(blocks) if 'class="lede"' in b[1]), None)
+    if at is None:
+        first_h2 = next((i for i, b in enumerate(blocks) if b[0] == "h2"), None)
+        opening = sum(words(b) for b in blocks[:first_h2]) if first_h2 is not None else 0
+        if first_h2 is not None and 40 <= opening <= 250:
+            at = first_h2
+        else:
+            seen = 0
+            for i, b in enumerate(blocks):
+                seen += words(b)
+                if seen >= 80:
+                    at = i + 1
+                    break
+    if at is None:
+        return h
+    while at < len(blocks) and (blocks[at][0] in ("nav", "ul", "ol", "blockquote") or "ffiliate" in h[blocks[at][2]:blocks[at][3]][:400]):
+        at += 1
+    if at >= len(blocks):
+        return h
+    cut = blocks[at - 1][3]
+    return h[:cut] + "\n" + OFFER_TOP + h[cut:]
+
+
 DISCLOSURE = ("<p class=\"affiliate-note\"><em>Some links in this article are affiliate links. "
               "As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</em></p>")
 AMAZON = re.compile(r'<a href="(https://(?:link\.amazon|amzn\.to|www\.amazon\.com)[^"]*)"(?![^>]*rel=)')
@@ -244,7 +312,7 @@ for idx, (meta, html_body) in enumerate(posts):
 <section class="post-body">
   <div class="wrap">
     <article class="article-body reveal">
-{html_body}
+{with_offer(html_body, meta)}
     </article>
   </div>
 </section>
@@ -416,33 +484,80 @@ json.dump([{k: m[k] for k in ("title", "slug", "description", "category", "date"
 # Cross-post kit. Standing rule: publish on the site first, then copy to LinkedIn, Medium,
 # Substack, etc. Every copy links back to the post here so the site stays the original.
 # One Markdown file per post in build/crosspost/ with the footer to paste under each copy.
+#
+# Tagged links: every link back to the post carries a short tag naming the outlet (utm_source) and
+# the kind of link (utm_medium: teaser, article, email, note, pitch). js/site.js counts each arrival
+# by tag (cookie-free, report at /clicks-admin) and then removes the tag from the address bar, so
+# the report shows which outlet and which kind of link sent readers to which post. The page's
+# canonical link is always the plain address, so the tags never create a second copy for search.
 XP_DIR = os.path.join(os.path.dirname(__file__), "crosspost")
 os.makedirs(XP_DIR, exist_ok=True)
+
+
+def tagged(url, source, medium):
+    return f"{url}?utm_source={source}&utm_medium={medium}"
+
+
+TEASER_OUTLETS = (("Facebook", "facebook", "teaser"), ("X", "x", "teaser"), ("Substack Note", "substack", "note"),
+                  ("Nextdoor", "nextdoor", "teaser"), ("Patch", "patch", "teaser"),
+                  ("Hyperentrepreneur community", "hyperentrepreneur", "teaser"),
+                  ("Local news pitch email", "email", "pitch"))
+
 for meta, _ in posts:
     url = post_url(meta["slug"])
+    teasers = "\n".join(f"- {name}: {tagged(url, src, med)}" for name, src, med in TEASER_OUTLETS)
     kit = f"""# Cross-post kit: {meta["title"]}
 
 Original (publish here first): {url}
 
 Order: 1) this site  2) LinkedIn  3) Medium  4) Substack / anywhere else.
-Paste the matching footer at the end of each copy. Keep the link exactly as written.
+Paste the matching footer at the end of each copy.
+
+Each link below ends with a short tag naming the outlet and the kind of link. The site counts
+arrivals by tag on the private report at /clicks-admin, then removes the tag from the reader's
+address bar. Use the link listed for that outlet exactly as written. Where an editor lets you
+hyperlink words, keep the visible wording plain and put the tagged link behind it.
 
 ## LinkedIn article footer
 
 Originally published at {url}
+
+Link it to: {tagged(url, "linkedin", "article")}
 
 ## LinkedIn teaser post
 
 Hook: written per article (five options drafted, John picks one), never the short answer.
 End the post with:
 
-Full article: {url}
+Full article: {tagged(url, "linkedin", "teaser")}
 
-## Medium / Substack footer
+## Other teaser links
+
+End each teaser with "Full article:" and the link for that outlet.
+
+{teasers}
+
+## Medium footer
 
 This article was first published on my site. Read the original, and the rest of the series, at {url}
 
-## Medium canonical link setting
+Link it to: {tagged(url, "medium", "article")}
+
+## Substack email post footer
+
+Originally published at {url}
+
+Link it to: {tagged(url, "substack", "email")}
+
+## Writing.io footer
+
+Originally published at {url}
+
+Link it to: {tagged(url, "writingio", "article")}
+
+## Plain link (no tag)
+
+Use the plain link for the Medium canonical link setting, Hacker News, and anywhere not listed above.
 
 {url}
 """

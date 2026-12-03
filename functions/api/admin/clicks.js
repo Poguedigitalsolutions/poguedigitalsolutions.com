@@ -1,7 +1,9 @@
-// Amazon link click report. Every request must carry the admin key:
+// Click report: Amazon links, free offers, and tagged links. Every request must carry the admin key:
 //   Authorization: Bearer <ADMIN_KEY>
 //
-//   GET /api/admin/clicks?days=30   -> click counts by product, by page, and by tracking ID
+//   GET /api/admin/clicks?days=30   -> Amazon click counts by product, by page, and by tracking ID,
+//                                      plus offer clicks and signups (offers, byOutlet) and
+//                                      arrivals through tagged links (arrivals)
 //   days: 7 | 30 | 90 | 365 | all   (default 30)
 
 const json = (data, status = 200) =>
@@ -46,5 +48,14 @@ export async function onRequestGet({ request, env }) {
     return json({ error: "The click table is not set up yet. Run the link_clicks setup from db/schema.sql in the D1 console for pds-comments." }, 503);
   }
   const total = byPage.reduce((n, r) => n + r.clicks, 0);
-  return json({ days, total, byItem, byPage, byTag, byDay });
+
+  // Offers and tagged links (functions/api/event.js). Each table is created by its first event,
+  // so until then its lists are simply empty.
+  const safe = (sql) => q(sql).catch(() => []);
+  const [offers, byOutlet, arrivals] = await Promise.all([
+    safe(`SELECT offer, pos, page, SUM(kind = 'click') AS clicks, SUM(kind = 'signup') AS signups, MAX(day) AS last_day FROM offer_events ${where} GROUP BY offer, pos, page ORDER BY signups DESC, clicks DESC, last_day DESC LIMIT 500`),
+    safe(`SELECT COALESCE(src, '(no tag)') AS src, SUM(kind = 'click') AS clicks, SUM(kind = 'signup') AS signups FROM offer_events ${where} GROUP BY src ORDER BY signups DESC, clicks DESC LIMIT 200`),
+    safe(`SELECT source, COALESCE(medium, '') AS medium, page, COUNT(*) AS visits, MAX(day) AS last_day FROM arrivals ${where} GROUP BY source, medium, page ORDER BY visits DESC, last_day DESC LIMIT 500`),
+  ]);
+  return json({ days, total, byItem, byPage, byTag, byDay, offers, byOutlet, arrivals });
 }

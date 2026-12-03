@@ -35,3 +35,27 @@ CREATE TABLE IF NOT EXISTS messages (
   ip_hash    TEXT,
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
+
+-- Free offers and next steps (cookie-free). One row per click on a link to an offer, or per signup
+-- form sent. functions/api/event.js also creates this table on first use.
+-- Nothing about the visitor is stored: no IP, no cookie, no browser details, no time of day.
+CREATE TABLE IF NOT EXISTS offer_events (
+  id    INTEGER PRIMARY KEY AUTOINCREMENT,
+  kind  TEXT NOT NULL,                       -- click | signup
+  page  TEXT NOT NULL,                       -- page the reader was on (for a signup: the page that led to the form)
+  offer TEXT NOT NULL,                       -- quick-check | assessments | subscribe | strategy-call | contact
+  pos   TEXT NOT NULL,                       -- top | body | end | nav | footer | page | box | direct
+  src   TEXT,                                -- tag the visit arrived with, e.g. linkedin/teaser (null when untagged)
+  day   TEXT NOT NULL DEFAULT (date('now'))  -- UTC date only
+);
+
+-- Arrivals through tagged links from other sites (cookie-free). One row per tagged visit.
+-- functions/api/event.js also creates this table on first use.
+CREATE TABLE IF NOT EXISTS arrivals (
+  id      INTEGER PRIMARY KEY AUTOINCREMENT,
+  page    TEXT NOT NULL,                       -- landing page, e.g. /blog/build-your-why
+  source  TEXT NOT NULL,                       -- utm_source: linkedin, medium, substack, facebook, x, ...
+  medium  TEXT,                                -- utm_medium: teaser, article, email, note, pitch
+  content TEXT,                                -- utm_content, optional
+  day     TEXT NOT NULL DEFAULT (date('now'))  -- UTC date only
+);

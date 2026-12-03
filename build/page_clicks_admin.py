@@ -1,4 +1,5 @@
-"""Amazon link click report at /clicks-admin. Not linked from the site, noindex.
+"""Click report at /clicks-admin: Amazon links, free offers and signups, and tagged links from
+other sites. Not linked from the site, noindex.
 Unlocks with the same ADMIN_KEY as /comments-admin (one unlock covers both in the same browser tab).
 Book and product names come from the link text in build/articles/*.md, so the report reads
 "Brain Rules by John Medina" instead of an Amazon product ID."""
@@ -35,8 +36,8 @@ body = f'''
 <section class="tight" style="padding-top:56px;">
   <div class="wrap" style="max-width:960px;">
     <span class="eyebrow">Private report</span>
-    <h1 style="font-size:clamp(28px,3.6vw,40px); margin-top:16px;">Amazon Link Clicks</h1>
-    <p style="margin-top:10px; color:var(--charcoal);">Which books and products readers clicked on this site, and on which page. Clicks only: Amazon's own reports show what sold.</p>
+    <h1 style="font-size:clamp(28px,3.6vw,40px); margin-top:16px;">Click Report</h1>
+    <p style="margin-top:10px; color:var(--charcoal);">Which Amazon links readers clicked, which free offers they clicked and signed up for, and which tagged links from other sites sent them here. Clicks only: Amazon's own reports show what sold, and ClickFunnels shows who signed up.</p>
 
     <form id="unlock" class="comments-form" style="margin-top:28px;">
       <label>Admin key <input name="key" type="password" autocomplete="current-password" required></label>
@@ -63,6 +64,16 @@ body = f'''
       <div class="click-wrap"><table class="click-table" id="t-page"></table></div>
       <h2 class="click-h">By tracking ID</h2>
       <div class="click-wrap"><table class="click-table" id="t-tag"></table></div>
+
+      <h2 class="click-h click-h-major">Free offers and next steps</h2>
+      <p class="click-sub">Clicks on links to the Quick Check, the assessments page, the blog signup, the contact page, and the strategy call, by page and by where the link sits. &ldquo;Forms sent&rdquo; counts a signup form being sent, credited to the page and link that led to it.</p>
+      <div class="click-wrap"><table class="click-table" id="t-offer"></table></div>
+      <h2 class="click-h">Offer activity by arrival tag</h2>
+      <p class="click-sub">The same clicks and forms, grouped by the tagged link the reader arrived through. &ldquo;(no tag)&rdquo; covers search, direct visits, and untagged links.</p>
+      <div class="click-wrap"><table class="click-table" id="t-outlet"></table></div>
+      <h2 class="click-h click-h-major">Arrivals through tagged links</h2>
+      <p class="click-sub">Visits that came in through a tagged link from a cross-post kit (build/crosspost), by outlet, kind of link, and landing page.</p>
+      <div class="click-wrap"><table class="click-table" id="t-arrive"></table></div>
     </div>
   </div>
 </section>
@@ -71,6 +82,7 @@ body = f'''
 .tabs .btn.is-active {{ background:var(--ink); color:var(--white); border-color:var(--ink); }}
 .click-total {{ font-size:18px; margin-top:24px; }}
 .click-h {{ font-size:20px; margin-top:32px; }}
+.click-h-major {{ margin-top:56px; padding-top:28px; border-top:2px solid var(--gold); }}
 .click-wrap {{ overflow-x:auto; margin-top:12px; }}
 .click-table {{ width:100%; border-collapse:collapse; font-size:15px; }}
 .click-table th, .click-table td {{ text-align:left; padding:10px 12px; border-bottom:1px solid var(--line-light); vertical-align:top; }}
@@ -93,6 +105,11 @@ body = f'''
   }}
   function itemLink(item){{ return item.indexOf('/')>0 ? 'https://'+item : 'https://www.amazon.com/dp/'+item; }}
   function pageName(p){{ return META.pages[p] ? esc(META.pages[p]) : (p==='/'?'Home page':esc(p)); }}
+  var OFFER={{'quick-check':'Brand Voice Quick Check','assessments':'Assessments page','subscribe':'Blog signup','strategy-call':'Strategy call (Calendly)','contact':'Contact page'}};
+  var POS={{top:'Top offer box',body:'Link in the article',end:'End of the page',nav:'Menu',footer:'Footer',page:'On the page',box:'Signup box',direct:'Opened directly'}};
+  function offerName(o){{ return esc(OFFER[o]||o); }}
+  function posName(p){{ return esc(POS[p]||p); }}
+  function num(n){{ return Number(n)||0; }}
   function table(el, head, rows, empty){{
     el.innerHTML = rows.length ? '<thead><tr>'+head+'</tr></thead><tbody>'+rows.join('')+'</tbody>'
                                : '<tbody><tr><td class="click-sub">'+empty+'</td></tr></tbody>';
@@ -118,6 +135,15 @@ body = f'''
       table(document.getElementById('t-tag'),'<th>Tracking ID</th><th class="n">Clicks</th>',
         d.byTag.map(function(r){{ return '<tr><td>'+esc(r.tag)+'</td><td class="n">'+r.clicks+'</td></tr>'; }}),
         'No clicks in this range yet.');
+      table(document.getElementById('t-offer'),'<th>Offer</th><th>Where the link sits</th><th>Page</th><th class="n">Clicks</th><th class="n">Forms sent</th>',
+        (d.offers||[]).map(function(r){{ return '<tr><td>'+offerName(r.offer)+'</td><td class="click-sub">'+posName(r.pos)+'</td><td><a href="'+esc(r.page)+'">'+pageName(r.page)+'</a></td><td class="n">'+num(r.clicks)+'</td><td class="n">'+num(r.signups)+'</td></tr>'; }}),
+        'No offer clicks or forms in this range yet.');
+      table(document.getElementById('t-outlet'),'<th>Arrived through</th><th class="n">Clicks</th><th class="n">Forms sent</th>',
+        (d.byOutlet||[]).map(function(r){{ return '<tr><td>'+esc(r.src)+'</td><td class="n">'+num(r.clicks)+'</td><td class="n">'+num(r.signups)+'</td></tr>'; }}),
+        'No offer clicks or forms in this range yet.');
+      table(document.getElementById('t-arrive'),'<th>Outlet</th><th>Kind of link</th><th>Landing page</th><th class="n">Visits</th>',
+        (d.arrivals||[]).map(function(r){{ return '<tr><td>'+esc(r.source)+'</td><td class="click-sub">'+esc(r.medium||'(none)')+'</td><td><a href="'+esc(r.page)+'">'+pageName(r.page)+'</a></td><td class="n">'+num(r.visits)+'</td></tr>'; }}),
+        'No tagged arrivals in this range yet.');
     }}).catch(function(e){{ document.getElementById('total').textContent=e.message; }});
   }}
   unlock.addEventListener('submit',function(ev){{
@@ -132,6 +158,6 @@ body = f'''
 </script>
 '''
 
-page = head("Amazon Link Clicks", "Private report of Amazon link clicks on this site.", "clicks-admin.html", indexable=False) + header("") + body + footer()
+page = head("Click Report", "Private report of Amazon link clicks, offer clicks, and tagged-link arrivals on this site.", "clicks-admin.html", indexable=False) + header("") + body + footer()
 open("clicks-admin.html", "w").write(page)
 print("clicks-admin.html", len(page), f"({len(titles)} product names)")
