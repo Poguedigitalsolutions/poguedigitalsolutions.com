@@ -37,7 +37,7 @@ html = head("Free Business Assessments | Brand Voice, AI Readiness, Systems, Com
   <div class="wrap">
     <div class="grid-2 reveal" style="gap:24px;">
       {card("brand-voice", "5 min", "Brand Voice Quick Check", "Discover whether your business has enough clarity and documentation to communicate consistently across people, platforms, and AI tools.", "Brand Voice AI", "Check Your Brand Voice", href="brand-voice-quick-check.html")}
-      {card("ai-readiness", "8 min", "AI Readiness Assessment", "Evaluate whether your business has the information, processes, safeguards, and team readiness needed to use AI effectively.", "AI and Automation", "Measure Your AI Readiness")}
+      {card("ai-readiness", "4 min", "AI Readiness Assessment", "Evaluate whether your leadership team has the skills, priorities, safeguards, and workflows needed to use AI effectively. Scores instantly across five areas.", "Executive AI Training", "Measure Your AI Readiness", href="executive-ai-training.html#assessment")}
       {card("continuity", "7 min", "Business Systems Assessment", "Identify repetitive work, undocumented processes, bottlenecks, and opportunities for better organization or automation. A gut check on what would happen to your marketing and operations if you disappeared for a month.", "Digital Strategy and Automation", "Review Your Business Systems")}
       {card("compass", "10 min", "Compass Assessment", "Explore how your purpose, skills, opportunities, service, and decisions align with the direction you want to pursue. Built on <a href=\"compass-method.html\">the Compass Method</a>: Heart at the center, with Purpose, Skill, Opportunity, and Service at the four points.", "The Compass Method", "Find Your Bearing")}
     </div>

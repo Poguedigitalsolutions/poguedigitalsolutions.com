@@ -132,6 +132,7 @@ def footer():
         <a href="solutions.html#ai-automation">AI and Automation</a>
         <a href="solutions.html#digital-strategy">Digital Strategy</a>
         <a href="solutions.html#training">Training and Workshops</a>
+        <a href="executive-ai-training.html">Executive AI Training</a>
         <a href="government.html">Government Services</a>
       </div>
       <div>

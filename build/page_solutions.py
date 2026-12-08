@@ -221,7 +221,7 @@ html = head(
         <h3 style="font-size:18px; margin-bottom:12px;">Training Formats</h3>
         {li(["Virtual workshops","In-person workshops","Team training","Group presentations","Conference sessions","Community education","Customized curriculum","Small-business intensives"])}
       </div>
-      <div><a href="contact.html#workshop" class="btn btn-outline-navy">View Training and Workshop Options <span class="btn-arrow">&rarr;</span></a></div>
+      <div style="display:flex; flex-direction:column; gap:12px; align-items:flex-start;"><a href="executive-ai-training.html" class="btn btn-gold">Executive AI Training <span class="btn-arrow">&rarr;</span></a><a href="contact.html#workshop" class="btn btn-outline-navy">View Training and Workshop Options <span class="btn-arrow">&rarr;</span></a></div>
     </div>
   </div>
 </section>

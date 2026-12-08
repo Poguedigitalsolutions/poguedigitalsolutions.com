@@ -97,7 +97,7 @@ FACTS = f"""## Key facts
 - Starweaver instructor channel: {STARWEAVER}
 """
 
-core = ["index.html", "solutions.html", "assessments.html", "compass-method.html", "government.html", "about.html", "contact.html"]
+core = ["index.html", "solutions.html", "assessments.html", "compass-method.html", "government.html", "executive-ai-training.html", "about.html", "contact.html"]
 llms = f"""# Pogue Digital Solutions, LLC
 
 > Pogue Digital Solutions is a veteran-owned digital strategy and AI systems consultancy in Conroe, Texas, founded by John M Pogue. It helps founder-led businesses and organizations organize their knowledge, clarify their brand voice, and build practical AI-assisted marketing and business systems, with a human approving the work.
