@@ -87,7 +87,7 @@ FACTS = f"""## Key facts
 - Legal name: Pogue Digital Solutions, LLC
 - Founder: John M Pogue, Founder and Creative Strategist. Navy veteran and former Hospital Corpsman. M.S. in Digital Marketing, Full Sail University. B.A. in Visual Communication.
 - Location: Conroe, Texas. Serves Greater Houston and clients nationwide.
-- Status: Veteran-owned, founder-led small business
+- Status: Veteran-owned, founder-led boutique consultancy
 - Core offers: Brand Voice AI (an AI-assisted business operating system that captures a company's knowledge, voice, and standards), AI and automation, digital strategy, training and workshops, government and organizational services
 - Method: The Compass Method (Purpose, Skill, Opportunity, Service, with Heart at the center)
 - Government: SAM.gov registered. UEI Y6S7ZHLJH5V6, CAGE 219K1. Primary NAICS 541613.
