@@ -76,7 +76,7 @@ The Sikarians would have paid for yours.
 - "Sikarian." Memory Alpha. [https://memory-alpha.fandom.com/wiki/Sikarian](https://memory-alpha.fandom.com/wiki/Sikarian)
 - "Funnel Hacking LIVE: Encore, The A.I. Era." ClickFunnels. [https://www.funnelhackinglive.com/fhl2026](https://www.funnelhackinglive.com/fhl2026)
 
-## Further reading
+## Further Reading
 
 - Keith R.A. DeCandido, "Star Trek: Voyager Rewatch: 'Prime Factors.'" Reactor. [https://reactormag.com/star-trek-voyager-rewatch-prime-factors/](https://reactormag.com/star-trek-voyager-rewatch-prime-factors/)
 - Jamahl Epsicokhan, "Prime Factors." Jammer's Reviews. [https://www.jammersreviews.com/st-voy/s1/prime.php](https://www.jammersreviews.com/st-voy/s1/prime.php)

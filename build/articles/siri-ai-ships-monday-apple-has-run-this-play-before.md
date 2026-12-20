@@ -2,6 +2,7 @@
 title: Siri AI Ships Monday.
 slug: siri-ai-ships-monday-apple-has-run-this-play-before
 description: Apple is paying Google to power the new Siri while building its own replacement. The Motorola ROKR shows how this partnership may end, and what small businesses can learn.
+seo_description: Apple pays Google to power the new Siri while building its own. The Motorola ROKR shows how this partnership may end, and what small businesses can learn.
 author: John M Pogue
 date: 2026-09-09
 category: AI Industry and Policy
@@ -45,7 +46,7 @@ Apple Continues Losing AI Experts to Meta (MacRumors) <https://www.macrumors.com
 
 Motorola ROKR E1 (Wikipedia). Dates, specs, pricing, and the press reaction. <https://en.wikipedia.org/wiki/Motorola_Rokr_E1>
 
-## Further reading
+## Further Reading
 
 **If you only read one thing beyond Apple's own paper,** Apple's Gemini-Siri Deal Is the Next Microsoft Antitrust Case, Not the Next App Store Fight (Luis Blanquez, The Antitrust Attorney Blog, May 2026). The sharpest argument published on this deal: Apple does not compete with Gemini; it neutralizes it by absorbing it, and swapping suppliers does not cure a foreclosure problem. <https://www.theantitrustattorney.com/apples-gemini-siri-deal-is-the-next-microsoft-antitrust-case-not-the-next-app-store-fight/>
 

@@ -2,6 +2,7 @@
 title: What Should a Small Business Automate First?
 slug: what-should-a-small-business-automate-first
 description: The first thing to automate is the task you repeat most often with the least judgment. Here is how to find it, why most businesses pick wrong, and a short method for deciding before you buy any software.
+seo_description: Automate the task you repeat most with the least judgment first. How to find it, why most businesses pick wrong, and how to decide before you buy software.
 author: John M Pogue
 date: 2026-10-05
 category: AI and Automation

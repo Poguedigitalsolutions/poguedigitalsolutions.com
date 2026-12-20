@@ -2,6 +2,8 @@
 title: The Builders Asked for Brakes. The Government Gave Three Answers.
 slug: the-builders-asked-for-brakes
 description: AI companies asked to slow down. The government gave three answers at once. A Navy surgical count, film ratings, and the ESRB show what real oversight needs.
+seo_title: AI Builders Asked for Brakes. Washington Gave Three Answers
+seo_description: AI companies asked to slow down. The government gave three answers at once. A Navy surgical count, film ratings, and the ESRB show what oversight needs.
 author: John M Pogue
 date: 2026-09-21
 category: AI Industry and Policy
@@ -167,7 +169,7 @@ We are going to settle who holds the authority to call a halt. The only question
 - [Basic Instinct](https://catalog.afi.com/Catalog/moviedetails/59185), AFI Catalog of Feature Films, on the initial NC-17 rating
 - [Everything You Never Knew About 'Basic Instinct,' 30 Years Later](https://www.indiewire.com/features/general/basic-instinct-details-sharon-stone-anniversary-1234707780/), IndieWire
 
-## Further reading
+## Further Reading
 
 For anyone who wants to follow a thread beyond what this piece covers.
 

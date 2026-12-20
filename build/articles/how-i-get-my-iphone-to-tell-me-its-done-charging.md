@@ -2,6 +2,7 @@
 title: How I Get My iPhone to Tell Me It's Done Charging
 slug: how-i-get-my-iphone-to-tell-me-its-done-charging
 description: iOS has no built-in full-charge alert, but the Shortcuts app can build one in a minute. Here's the setup, and why 80% is a better target than 100% for your battery.
+seo_description: iOS has no built-in full-charge alert, but the Shortcuts app can build one in a minute. Here's the setup, and why 80% beats 100% for your battery.
 author: John M Pogue
 date: 2026-10-20
 category: AI and Automation

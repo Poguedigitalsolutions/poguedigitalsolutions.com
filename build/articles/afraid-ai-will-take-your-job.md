@@ -2,6 +2,8 @@
 title: Afraid AI Will Take Your Job? Here's How to Become Harder to Replace
 slug: afraid-ai-will-take-your-job
 description: How to become harder to replace with AI: open big by defining the problem, let AI do the heavy lifting, and close big with human judgment and accountability.
+seo_title: Afraid AI Will Take Your Job? How to Be Harder to Replace
+seo_description: How to become harder to replace with AI: define the problem yourself, let AI do the heavy lifting, and close with human judgment and accountability.
 author: John M Pogue
 date: 2026-08-01
 category: AI and Automation
@@ -359,7 +361,7 @@ I created an **AI Job Security Prompt** to help you identify:
 
 Comment **PROMPT,** and I'll send it to you.
 
-## Further reading
+## Further Reading
 
 - [World Economic Forum: The Future of Jobs Report 2025](https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/)
 - [OECD: AI and Skills](https://www.oecd.org/en/publications/ai-and-skills_f843b352-en/full-report.html)

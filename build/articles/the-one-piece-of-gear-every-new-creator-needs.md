@@ -2,6 +2,7 @@
 title: The One Piece of Gear Every New Creator Needs
 slug: the-one-piece-of-gear-every-new-creator-needs
 description: Before lights, microphones or editing apps, get a selfie stick that stands up as a tripod. Here is why it is the first thing I recommend to every client, and the exact one I tell them to buy.
+seo_description: Before lights, mics, or editing apps, get a selfie stick that stands up as a tripod. Why I recommend it to every client first, and which one to buy.
 author: John M Pogue
 date: 2026-10-08
 category: Marketing

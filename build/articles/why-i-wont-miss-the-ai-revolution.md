@@ -2,6 +2,7 @@
 title: Why I Won't Miss the AI Revolution
 slug: why-i-wont-miss-the-ai-revolution
 description: John M Pogue watched the internet and smartphone revolutions from the sidelines. Why he is prepared for the AI revolution, and why this time he is in the game.
+seo_description: John M Pogue watched the internet and smartphone revolutions from the sidelines. Why he's prepared for the AI revolution, and in the game this time.
 author: John M Pogue
 date: 2026-06-21
 category: AI and Automation

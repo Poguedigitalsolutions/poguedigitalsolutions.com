@@ -2,6 +2,8 @@
 title: Why Isn't America a Perfect 100? A Veteran's Curiosity About Freedom Rankings
 slug: why-isnt-america-a-perfect-100
 description: A veteran looks at why Freedom House scores the United States 81 out of 100, how freedom indexes define freedom, and what a homegrown scorecard might weigh.
+seo_title: Why Isn't America a Perfect 100 on Freedom Rankings?
+seo_description: A veteran asks why Freedom House scores the United States 81 out of 100, how freedom indexes define freedom, and what a homegrown scorecard would weigh.
 author: John M Pogue
 date: 2026-06-09
 category: Veteran Perspective

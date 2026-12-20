@@ -2,6 +2,8 @@
 title: What Adam Sandler's Click Teaches Us About Letting AI Run Your Life
 slug: what-adam-sandlers-click-teaches-us-about-letting-ai-run-your-life
 description: John M Pogue uses the 2006 comedy Click, where a magic remote learns to skip life for its owner, to explain automation bias and five habits that keep you in charge of the AI tools that learn from you.
+seo_title: Adam Sandler's Click: What It Teaches About AI Autopilot
+seo_description: John M Pogue uses the 2006 comedy Click, where a remote skips life for its owner, to explain automation bias and five habits for staying in charge of AI.
 author: John M Pogue
 date: 2026-11-09
 category: AI and Automation

@@ -2,6 +2,7 @@
 title: How Do You Capture the Knowledge Inside a Founder's Head?
 slug: how-do-you-capture-the-knowledge-inside-a-founders-head
 description: Founder knowledge gets captured one conversation at a time, not in a single brain-dump session. Here is the interview method, the categories that matter, and why most documentation efforts fail before they start.
+seo_description: Founder knowledge gets captured one conversation at a time. The interview method, the categories that matter, and why most documentation fails early.
 author: John M Pogue
 date: 2026-10-05
 category: Business Systems

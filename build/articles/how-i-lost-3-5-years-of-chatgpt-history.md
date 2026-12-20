@@ -2,6 +2,7 @@
 title: How I Lost 3.5 Years of ChatGPT History in One App Update
 slug: how-i-lost-3-5-years-of-chatgpt-history
 description: One ChatGPT app update wiped three and a half years of organized projects. Why you should export your AI history every 90 days, and the backup guide to do it.
+seo_description: One ChatGPT app update wiped 3.5 years of organized projects. Why you should export your AI history every 90 days, and a backup guide to do it.
 author: John M Pogue
 date: 2026-07-20
 category: AI and Automation

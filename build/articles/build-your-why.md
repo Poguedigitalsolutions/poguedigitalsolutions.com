@@ -2,6 +2,8 @@
 title: Build Your Why: How to Stay Motivated When the Work Gets Hard
 slug: build-your-why
 description: John M Pogue shares the boyhood worry about losing his father's knowledge that showed him what a why is, then explains how to build yours in four steps, with the research on what keeps people going when the work gets hard.
+seo_title: Build Your Why: How to Stay Motivated When Work Gets Hard
+seo_description: A boyhood worry about losing his father's knowledge showed John M Pogue what a why is. How to build yours in four steps, and what keeps people going.
 author: John M Pogue
 date: 2026-11-30
 category: Business Systems

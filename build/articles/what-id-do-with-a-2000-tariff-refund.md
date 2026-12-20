@@ -2,6 +2,7 @@
 title: What I'd Do With a $2,000 Tariff Refund (Credit Avenger Style)
 slug: what-id-do-with-a-2000-tariff-refund
 description: The Credit Avenger plan for a $2,000 windfall: shore up the emergency fund, hit the debt snowball, kill a monthly payment, and invest in skills that pay.
+seo_title: What I'd Do With a $2,000 Tariff Refund
 author: John M Pogue
 date: 2025-11-27
 category: Personal Finance

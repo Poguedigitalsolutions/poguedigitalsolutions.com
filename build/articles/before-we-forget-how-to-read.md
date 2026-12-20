@@ -2,6 +2,7 @@
 title: Before We Forget How to Read
 slug: before-we-forget-how-to-read
 description: Reading scores were falling before AI arrived. Used the wrong way, AI could make reading a privilege again. Used the right way, it could be the best reading coach we have ever had.
+seo_description: Reading scores were falling before AI arrived. Used wrong, AI could make reading a privilege again. Used right, it's the best reading coach we've had.
 author: John M Pogue
 date: 2026-10-12
 category: AI and Automation
@@ -124,7 +125,7 @@ So here's my ask. Pick up something long this week and read it with your own eye
 - Kosmyna, N., Hauptmann, E., Yuan, Y. T., Situ, J., Liao, X.-H., Beresnitzky, A. V., Braunstein, I., & Maes, P. (2025). *Your brain on ChatGPT: Accumulation of cognitive debt when using an AI assistant for essay writing task* [Preprint]. arXiv. [https://arxiv.org/abs/2506.08872](https://arxiv.org/abs/2506.08872)
 - The Hill. (2025). What to know about the latest declines in student scores on the Nation's Report Card. *Yahoo News*. [https://www.yahoo.com/news/articles/know-latest-declines-student-scores-165934896.html](https://www.yahoo.com/news/articles/know-latest-declines-student-scores-165934896.html)
 
-## Further reading
+## Further Reading
 
 - Maryanne Wolf, *Reader, Come Home: The Reading Brain in a Digital World* (2018). A reading scientist writes letters to the reader about what screens are doing to deep reading, and how to protect it in children and adults.
 - Nicholas Carr, *The Shallows: What the Internet Is Doing to Our Brains* (2010). The earlier warning about skimming culture. Read it and ask what changes when the machine does the skimming for us.

@@ -2,6 +2,8 @@
 title: Rely on Your Own Wrist: What a Turkish War Games Notice Taught Me About AI
 slug: rely-on-your-own-wrist
 description: A one-word Turkish idiom, bileğinize, means rely on your own strength. Grip strength research shows why that matters, and why letting AI do all of our gripping could weaken the skills we need most.
+seo_title: Rely on Your Own Wrist: A Turkish Idiom's Lesson on AI
+seo_description: Bileğinize, a one-word Turkish idiom, means rely on your own strength. Grip research shows why letting AI do all our gripping may weaken our skills.
 author: John M Pogue
 date: 2026-10-23
 category: AI and Automation
@@ -86,7 +88,7 @@ Use every tool you can. Just make sure that when the moment comes, your own wris
 - [Get a Grip: Global Study Finds Grip Strength Is a Simple and Powerful Predictor of Death](https://blogs.nejm.org/cardioexchange/2015/05/13/get-a-grip-global-study-finds-grip-strength-is-a-simple-and-powerful-predictor-of-death). NEJM Journal Watch CardioExchange, May 2015.
 - [Grip strength may predict risk for mortality, CVD](https://www.healio.com/news/cardiology/20150821/grip-strength-may-predict-risk-for-mortality-cvd). Healio, 2015.
 
-## Further reading
+## Further Reading
 
 - [Before We Forget How to Read](/blog/before-we-forget-how-to-read). My earlier piece on how AI could make reading a privilege again, or the best reading coach we've ever had.
 - [AI might already be warping our brains, leaving our judgment and critical thinking 'atrophied and unprepared'](https://www.fortune.com/2025/02/11/ai-impact-brain-critical-thinking-microsoft-study). *Fortune*, February 2025. Covers a Microsoft Research and Carnegie Mellon survey of 319 knowledge workers. People who trusted AI more did less critical thinking. People who trusted their own skills did more.

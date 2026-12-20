@@ -2,6 +2,7 @@
 title: The Hourglass at 50
 slug: the-hourglass-at-50
 description: At 50 I realized more time lay behind me than ahead. You can't add sand to the hourglass, but AI can change how much each grain carries. Here's how I got a nightly 30-minute review down to a few minutes.
+seo_description: At 50, more time lay behind me than ahead. AI can't add sand to the hourglass, but it can change what each grain carries. How I cut my nightly review.
 author: John M Pogue
 date: 2026-10-23
 category: AI and Automation
@@ -75,7 +76,7 @@ What's your "is gold"?
 - Noy, S. and Zhang, W. (2023). [Experimental evidence on the productivity effects of generative artificial intelligence](https://economics.mit.edu/news/study-finds-chatgpt-boosts-worker-productivity-some-writing-tasks). *Science*. Professionals using ChatGPT on writing tasks finished about 40% faster, and their work was graded 18% higher.
 - Brynjolfsson, E., Li, D. and Raymond, L. (2023). [Generative AI at Work](https://www.nber.org/papers/w31161). NBER Working Paper 31161. Customer support agents with an AI assistant resolved about 14% more issues per hour, and newer agents gained about 34%.
 
-## Further reading
+## Further Reading
 
 - Oliver Burkeman, [Four Thousand Weeks: Time Management for Mortals](https://en.wikipedia.org/wiki/Four_Thousand_Weeks:_Time_Management_for_Mortals) (2021). If you live to 80, you get about four thousand weeks. A book about spending them on what matters instead of trying to get everything done.
 - Tim Urban, [The Tail End](https://waitbutwhy.com/2015/12/the-tail-end.html), Wait But Why (2015). A short essay that counts the time you have left with the people you love. It pairs well with the hourglass.

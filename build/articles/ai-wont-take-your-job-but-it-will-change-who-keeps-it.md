@@ -2,6 +2,7 @@
 title: AI Won't Take Your Job, But It Will Change Who Keeps It!
 slug: ai-wont-take-your-job-but-it-will-change-who-keeps-it
 description: The professionals who keep their jobs will direct, challenge, evaluate, and multiply AI output. A human and AI workflow for starting strong and finishing strong.
+seo_description: The people who keep their jobs will direct, challenge, evaluate, and multiply AI output. A human and AI workflow for starting strong and finishing strong.
 author: John M Pogue
 date: 2026-08-25
 category: AI and Automation

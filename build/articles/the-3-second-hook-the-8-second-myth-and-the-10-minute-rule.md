@@ -2,6 +2,7 @@
 title: The 3-Second Hook, the 8-Second Myth, and the 10-Minute Rule
 slug: the-3-second-hook-the-8-second-myth-and-the-10-minute-rule
 description: John M Pogue traces the 8-second attention span claim from a Fandango commercial back to its source, shows the research behind the 3-second hook and the 10-minute classroom rule, and explains how to check a statistic before you repeat it.
+seo_description: John M Pogue traces the 8-second attention span claim to its source, explains the 3-second hook and 10-minute rule, and shows how to check a statistic.
 author: John M Pogue
 date: 2026-10-31
 category: Marketing

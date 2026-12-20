@@ -2,6 +2,7 @@
 title: AI Has a New Name in Washington. Laughable or Not, Learn It.
 slug: ai-has-a-new-name-in-washington
 description: Washington now calls AI "super intelligence" and has a new Super Intelligence Force to match. What changed, who is in charge, and what small business owners should do about it.
+seo_description: Washington now calls AI super intelligence and has a Super Intelligence Force. What changed, who's in charge, and what small businesses should do.
 author: John M Pogue
 date: 2026-10-05
 category: AI Industry and Policy
@@ -84,7 +85,7 @@ What do you think? Smart move, PR stunt, or both?
 - [Newly declassified report shows U.S. intelligence community remains divided over likely origin of Covid](https://www.nbcnews.com/politics/politics-news/us-intelligence-agencies-remain-divided-likely-covid-origin-rcna90914), NBC News, June 2023
 - [CIA now says COVID most likely originated from a lab leak but has "low confidence" in its assessment](https://www.cbsnews.com/news/cia-covid-likely-originated-lab-low-confidence-assessment/), CBS News
 
-## Further reading
+## Further Reading
 
 - [The Builders Asked for Brakes. The Government Gave Three Answers.](/blog/the-builders-asked-for-brakes), my earlier piece on the AI Force announcement and who should hold the authority to call a halt
 - [Trump suggests rebranding AI with a new name, says he's also creating an AI Force](https://techcrunch.com/2026/09/19/trump-suggests-rebranding-ai-with-a-new-name-says-hes-also-creating-an-ai-force/), TechCrunch, September 19, 2026

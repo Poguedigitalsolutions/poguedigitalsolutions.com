@@ -2,12 +2,13 @@
 blog/feed.xml (RSS), and resources.html (which points into the blog).
 
 Article front matter: title, slug, description, author, date, category, reading_time,
-optional updated (YYYY-MM-DD), keywords (comma list), and image + image_alt (a hand-made social
+optional updated (YYYY-MM-DD), seo_title (60 characters or fewer) and seo_description
+(155 or fewer) when the title or description runs longer, keywords (comma list), and image + image_alt (a hand-made social
 banner, e.g. img/<slug>-social.jpg). Without image, og_cards.py draws a title card for the post.
 
 Article template (every post): the short answer, the body, then "## References" (plain source
-links, no affiliate links) and "## Further reading". Amazon links get rel="sponsored", and the
-affiliate disclosure is placed directly under the Further reading heading automatically.
+links, no affiliate links) and "## Further Reading". Amazon links get rel="sponsored", and the
+affiliate disclosure is placed directly under the Further Reading heading automatically.
 The build lists any post missing either section.
 
 AEO hooks in the Markdown:
@@ -75,7 +76,7 @@ AMAZON = re.compile(r'<a href="(https://(?:link\.amazon|amzn\.to|www\.amazon\.co
 
 
 def affiliate(h):
-    """Mark Amazon links as sponsored and put the disclosure under the Further reading heading."""
+    """Mark Amazon links as sponsored and put the disclosure under the Further Reading heading."""
     h = AMAZON.sub(r'<a href="\1" target="_blank" rel="sponsored nofollow noopener"', h)
     m = re.search(r'(<h2 id="further-reading">[^<]*</h2>)(.*?)(?=<h2 |\Z)', h, re.S | re.I)
     if m and re.search(r"link\.amazon|amzn\.to|amazon\.com", m.group(2)) and "Amazon Associate" not in m.group(2):
@@ -140,8 +141,8 @@ posts.sort(key=lambda p: (p[0]["date"], p[0]["title"]), reverse=True)
 
 def template_gaps(h):
     if 'id="references-and-further-reading"' in h:
-        return ["References and Further reading share one heading"]
-    return [sec for sec, anchor in (("References", "references"), ("Further reading", "further-reading"))
+        return ["References and Further Reading share one heading"]
+    return [sec for sec, anchor in (("References", "references"), ("Further Reading", "further-reading"))
             if f'id="{anchor}"' not in h]
 missing = [(m["slug"], template_gaps(h)) for m, h in posts]
 missing = [(slug, secs) for slug, secs in missing if secs]
@@ -220,7 +221,15 @@ for idx, (meta, html_body) in enumerate(posts):
   </div>
 </section>''' if rel else ""
 
-    page = head(f'{meta["title"]} | Pogue Digital Solutions Blog', meta["description"], f"blog/{slug}.html",
+    # SEO audit Dec 20, 2026: Google shows about 60 characters of a title, so the
+    # blog suffix is added only when the full title still fits in 60.
+    BLOG_SUFFIX = " | Pogue Digital Solutions Blog"
+    # Optional seo_title / seo_description: shorter versions for the <title> tag and the
+    # meta description, so the on-page headline and dek (and the banners) keep the full wording.
+    seo_title = meta.get("seo_title") or meta["title"]
+    seo_desc = meta.get("seo_description") or meta["description"]
+    page_title = seo_title + BLOG_SUFFIX if len(seo_title + BLOG_SUFFIX) <= 60 else seo_title
+    page = head(htmlmod.escape(page_title, quote=True), htmlmod.escape(seo_desc, quote=True), f"blog/{slug}.html",
                 jsonld=jsonld, og_type="article", extra_meta=extra,
                 og_image=og_image,
                 og_image_alt=htmlmod.escape(meta.get("image_alt", ""), quote=True)) + header("blog/index.html") + f'''
@@ -232,7 +241,7 @@ for idx, (meta, html_body) in enumerate(posts):
     <h1 style="font-size:clamp(32px,4.6vw,54px); color:#fff; margin-top:14px;">{meta["title"]}</h1>
     <p style="font-size:17px; margin-top:18px; max-width:680px;">{meta["description"]}</p>
     <div class="article-meta" style="margin-top:28px;">
-      <span class="article-byline"><img src="{PORTRAIT}" alt=""><strong>John M Pogue</strong></span>
+      <span class="article-byline"><img src="{PORTRAIT}" alt="John M Pogue"><strong>John M Pogue</strong></span>
       <span>Published <time datetime="{meta["date"]}">{nice_date(meta["date"])}</time></span>
       {updated_line}
       <span>{meta["reading_time"]} read</span>

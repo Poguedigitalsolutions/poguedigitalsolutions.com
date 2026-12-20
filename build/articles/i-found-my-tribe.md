@@ -2,6 +2,7 @@
 title: I Found My Tribe: What the Navy, Rocky Horror, and Lucy Darling Have in Common
 slug: i-found-my-tribe
 description: A Navy veteran, a cult film, and a viral magician share the same seven parts of a tribe. Name those parts and you can build a community on purpose.
+seo_title: How to Build a Tribe: Lessons From the Navy and Rocky Horror
 author: John M Pogue
 date: 2026-10-24
 category: Marketing
@@ -96,7 +97,7 @@ That's what a tribe does. It puts its people on a pedestal. The Navy Memorial sa
 - [Interview: Carisa Hendrix on Lucy Darling](https://www.talktheatretome.com/theatre/lucydarlinginterview). Talk Theatre to Me.
 - [*Tribe: On Homecoming and Belonging*](https://www.hachettebookgroup.com/titles/sebastian-junger/tribe/9781455566402/), Sebastian Junger (2016). Twelve, Hachette Book Group.
 
-## Further reading
+## Further Reading
 
 - [*Tribe: On Homecoming and Belonging*](https://link.amazon/B0hrf8BFF), Sebastian Junger. Why veterans miss the belonging of their units, and what modern life lost.
 - [*Tribes: We Need You to Lead Us*](https://link.amazon/B0hDJ1JTm), Seth Godin. How anyone can gather a tribe around an idea, written for people building businesses and movements.

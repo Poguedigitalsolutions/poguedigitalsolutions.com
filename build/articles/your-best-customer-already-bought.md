@@ -2,6 +2,7 @@
 title: Your best customer already bought.
 slug: your-best-customer-already-bought
 description: Your past customers are your most valuable asset. Three ways a small business can sell them the next thing: the natural next purchase, a maintenance plan, and an introduction.
+seo_description: Your past customers are your most valuable asset. Three ways to sell them the next thing: the next purchase, a maintenance plan, and an introduction.
 author: John M Pogue
 date: 2026-09-08
 category: Marketing

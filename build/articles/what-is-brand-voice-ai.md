@@ -2,6 +2,7 @@
 title: What Is Brand Voice AI?
 slug: what-is-brand-voice-ai
 description: Brand Voice AI is an AI-assisted business operating system that captures a company's knowledge, voice, and standards so people and AI tools can create consistent work. Here is what it organizes, how it works, and who it is for.
+seo_description: Brand Voice AI captures a company's knowledge, voice, and standards so people and AI tools create consistent work. What it organizes and who it's for.
 author: John M Pogue
 date: 2026-10-05
 category: Brand Voice

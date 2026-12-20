@@ -2,6 +2,8 @@
 title: AI Marketing Is Not a Funnel Anymore. It Is a Business Operating System.
 slug: ai-marketing-is-not-a-funnel-anymore
 description: Customers do not fall through a funnel. Marketing in the AI era needs continuity across research, brand, offers, content, and approval: a business operating system.
+seo_title: Why AI Marketing Needs a Business Operating System
+seo_description: Customers don't fall through a funnel. AI marketing needs continuity across research, brand, offers, content, and approval: a business operating system.
 author: John M Pogue
 date: 2026-07-30
 updated: 2026-11-19

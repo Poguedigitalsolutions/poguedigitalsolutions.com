@@ -2,6 +2,8 @@
 title: Rebel Without a Claude: Stop Sounding Like Everyone Else's AI
 slug: rebel-without-a-claude
 description: AI is making entrepreneurs sound alike. The fix is giving AI more of you: your stories, opinions, humor, and values, so it amplifies the identity you already have.
+seo_title: Rebel Without a Claude: Stop Sounding Like Everyone's AI
+seo_description: AI is making entrepreneurs sound alike. The fix: give AI more of you, your stories, opinions, humor, and values, so it amplifies who you already are.
 author: John M Pogue
 date: 2026-07-29
 category: Brand Voice

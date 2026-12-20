@@ -2,6 +2,7 @@
 title: Why I Named My AI Assistant Ms MoneyPenny
 slug: why-i-named-my-ai-assistant-ms-moneypenny
 description: What a land tech in an oil and gas office taught John M Pogue about the job an AI assistant should do: organize, draft, guard the calendar, and never send without a yes.
+seo_description: What a land tech in an oil and gas office taught John M Pogue about an AI assistant's job: organize, draft, guard the calendar, never send without a yes.
 author: John M Pogue
 date: 2026-09-26
 category: AI and Automation

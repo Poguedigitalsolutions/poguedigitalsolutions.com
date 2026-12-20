@@ -2,6 +2,8 @@
 title: What Is Claude Duet? A Plain-Language Guide to the AI Assistant That Messages You First
 slug: what-is-claude-duet
 description: A plain-language guide to Claude Duet, Anthropic's AI assistant that messages you first: what it does, what it asks before it acts, who can get it, and its limits as of November 2026.
+seo_title: What Is Claude Duet? A Plain-Language Guide
+seo_description: A plain-language guide to Claude Duet, Anthropic's AI assistant that messages you first: what it does, what it asks first, and its limits as of Nov 2026.
 author: John M Pogue
 date: 2026-11-19
 category: AI and Automation

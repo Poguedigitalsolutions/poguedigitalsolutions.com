@@ -2,6 +2,7 @@
 title: Don't Tell Me It Can't Be Done: Rethinking the LinkedIn Profile Ring
 slug: rethinking-the-linkedin-profile-ring
 description: LinkedIn only offers an #OpenToWork ring. How John M Pogue turned that limitation into a custom profile badge, a branding workflow, and a Custom GPT.
+seo_title: How I Made a Custom LinkedIn Profile Picture Ring
 author: John M Pogue
 date: 2026-07-25
 category: Brand Voice

@@ -2,6 +2,8 @@
 title: How to Write a Better AI Prompt: Lessons From a Peanut Butter and Jelly Sandwich
 slug: how-to-write-a-better-ai-prompt
 description: John M Pogue uses the peanut butter and jelly sandwich exercise, the old saying garbage in, garbage out, and his own missed request to show how to write a better AI prompt and how to check what the AI did.
+seo_title: How to Write a Better AI Prompt: Lessons From a PB and J
+seo_description: John M Pogue uses the peanut butter and jelly sandwich exercise and garbage in, garbage out to show how to write a better AI prompt and check the work.
 author: John M Pogue
 date: 2026-11-13
 category: AI and Automation

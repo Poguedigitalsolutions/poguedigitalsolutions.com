@@ -2,6 +2,7 @@
 title: How to Ask AI the Right Question: A Lesson From I, Robot
 slug: how-to-ask-ai-the-right-question
 description: In the 2004 movie I, Robot, a hologram only gives up the answer when the detective asks the right question. AI works the same way. Here is how to ask better questions, check the answers, and teach your AI to know you.
+seo_description: In I, Robot, a hologram answers only when the detective asks the right question. AI works the same way. How to ask better questions and check answers.
 author: John M Pogue
 date: 2026-10-30
 category: AI and Automation
