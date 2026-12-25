@@ -7,6 +7,7 @@ date: 2026-12-24
 category: AI and Automation
 reading_time: 6 min
 keywords: AI skill vs prompt, when to create an AI skill, what is an AI skill, Claude skills, ChatGPT skills, AI hallucinations, AI automation
+source: https://www.linkedin.com/pulse/when-should-you-build-ai-skill-instead-prompt-john-m-pogue-ff28c
 ---
 
 # When Should You Build an AI Skill Instead of a Prompt?
