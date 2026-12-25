@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>When Should You Build an AI Skill Instead of a Prompt? | Reader and Print View | Pogue Digital Solutions</title>
+<meta name="description" content="How to tell when a task deserves an AI skill, when a prompt is enough, what to do when a skill grows too big, and the two checks to put in every one.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://poguedigitalsolutions.com/blog/when-to-build-an-ai-skill">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+/* Black and white for printing: the page uses only black, grays, and white so it prints sharp on any printer
+   and saves color ink. Brand colors appear only in the screen toolbar, which never prints. */
+:root { --ink:#000; --text:#1a1a1a; --mid:#444; --soft:#666; --rule:#bdbdbd; --brand-navy:#0B1F3A; --brand-gold:#D4AF37; }
+* { box-sizing:border-box; }
+/* Reading font: Libre Caslon Text (brand serif, cut for body paragraphs). Georgia is the fallback built into nearly every device. */
+body { margin:0; background:#e6e6e6; color:var(--text); font-family:'Libre Caslon Text',Georgia,'Times New Roman',serif; }
+h1, h2, h3 { font-family:'Libre Caslon Text',Georgia,'Times New Roman',serif; color:var(--ink); font-weight:700; line-height:1.2; }
+a { color:var(--ink); }
+
+/* ---- screen-only toolbar ---- */
+.print-bar { position:sticky; top:0; z-index:5; display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap;
+  padding:12px 16px; background:var(--brand-navy); color:#fff; font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:.06em; text-transform:uppercase; }
+.print-bar a { color:#f0d77a; text-decoration:none; }
+.print-bar button { display:inline-flex; align-items:center; gap:8px; font:inherit; letter-spacing:inherit; text-transform:inherit; cursor:pointer; border:0; border-radius:999px;
+  padding:10px 20px; background:var(--brand-gold); color:var(--brand-navy); font-weight:600; }
+.print-bar .hint { color:rgba(255,255,255,.6); text-transform:none; letter-spacing:0; font-family:'Inter',sans-serif; font-size:12.5px; }
+
+/* ---- the sheet: looks like paper on screen ---- */
+.sheet { background:#fff; max-width:8.5in; margin:24px auto 48px; padding:.75in .8in; box-shadow:0 2px 18px rgba(0,0,0,.12); }
+@media (max-width:700px) { .sheet { margin:0; padding:28px 18px; box-shadow:none; } .print-bar .hint { display:none; } }
+
+.letterhead { break-inside:avoid; }
+.letterhead img { display:block; width:100%; height:auto; margin:0; padding-bottom:6px; border-bottom:2px solid var(--ink); }
+.letterhead .site { display:block; text-align:right; margin-top:6px; font-family:'IBM Plex Mono',monospace; font-size:9pt; letter-spacing:.06em; color:var(--ink); text-decoration:none; }
+
+.eyebrow { display:block; margin-top:22px; font-family:'IBM Plex Mono',monospace; font-size:8.5pt; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); }
+h1 { font-size:24pt; margin:8px 0 10px; }
+.dek { font-size:12pt; line-height:1.5; color:var(--mid); margin:0 0 14px; }
+.byline { font-family:'IBM Plex Mono',monospace; font-size:8.5pt; letter-spacing:.06em; text-transform:uppercase; color:var(--mid);
+  padding:8px 0 14px; border-bottom:1px solid var(--rule); margin-bottom:22px; }
+.byline strong { font-family:'Libre Caslon Text',Georgia,serif; font-size:11pt; letter-spacing:0; text-transform:none; color:var(--ink); }
+
+.body { font-size:11.5pt; line-height:1.6; }
+.body p { margin:0 0 .85em; orphans:3; widows:3; }
+.body h2 { font-size:16pt; margin:1.4em 0 .5em; break-after:avoid; page-break-after:avoid; }
+.body h3 { font-size:13pt; margin:1.2em 0 .4em; break-after:avoid; page-break-after:avoid; }
+.body ul, .body ol { padding-left:1.4em; margin:0 0 1em; }
+.body li { margin-bottom:.35em; }
+.body strong { color:var(--ink); }
+.body a { text-decoration:underline; text-underline-offset:2px; text-decoration-color:var(--rule); }
+.body blockquote { margin:1em 0; padding:.2em 0 .2em 1em; border-left:3px solid var(--ink); font-family:'Libre Caslon Text',Georgia,serif; font-style:italic; color:var(--text); }
+.body img { max-width:100%; height:auto; break-inside:avoid; }
+.body table { width:100%; border-collapse:collapse; font-size:10pt; margin:1em 0; break-inside:avoid; }
+.body th, .body td { border:1px solid var(--rule); padding:5px 8px; text-align:left; vertical-align:top; }
+.body hr { border:0; border-top:1px solid var(--rule); margin:1.5em 0; }
+.body .lede { font-size:12pt; padding:12px 16px; border-left:3px solid var(--ink); break-inside:avoid; }
+.body .source-note { font-size:9.5pt; color:var(--soft); font-style:italic; }
+sup.ref { font-family:'IBM Plex Mono',monospace; font-size:7pt; color:var(--soft); margin-left:1px; }
+
+.faq-print h2 { font-size:16pt; margin:1.4em 0 .5em; }
+.faq-print h3 { font-size:12pt; margin:1em 0 .3em; break-after:avoid; }
+.faq-print .a { font-size:11.5pt; line-height:1.6; margin-bottom:.6em; }
+
+.endnotes { margin-top:28px; padding-top:12px; border-top:1px solid var(--rule); break-inside:auto; }
+.endnotes h2 { font-size:12pt; margin:0 0 8px; }
+.endnotes ol { margin:0; padding-left:2.2em; font-family:'IBM Plex Mono',monospace; font-size:8.5pt; line-height:1.5; color:var(--mid); }
+.endnotes li { margin-bottom:3px; word-break:break-all; break-inside:avoid; }
+
+.colophon { margin-top:26px; padding-top:14px; border-top:2px solid var(--ink); display:grid; grid-template-columns:1fr; gap:6px; break-inside:avoid; }
+.colophon .bio { font-size:9.5pt; line-height:1.5; color:var(--mid); margin:0; }
+.colophon .bio strong { font-family:'Libre Caslon Text',Georgia,serif; color:var(--ink); font-size:10.5pt; }
+.colophon .url { grid-column:1 / -1; font-family:'IBM Plex Mono',monospace; font-size:8.5pt; color:var(--mid); word-break:break-all; }
+.subscribe-qr { grid-column:1 / -1; display:flex; gap:14px; align-items:center; margin:6px 0 4px; padding:10px 12px; border:1px solid var(--ink); break-inside:avoid; }
+.subscribe-qr img { width:.95in; height:.95in; display:block; flex:0 0 auto; }
+.subscribe-qr p { margin:0; font-size:9pt; line-height:1.45; color:var(--mid); }
+.subscribe-qr strong { display:block; font-family:'Libre Caslon Text',Georgia,serif; font-size:10.5pt; color:var(--ink); margin-bottom:2px; }
+.subscribe-qr .u { font-family:'IBM Plex Mono',monospace; font-size:7.5pt; color:var(--soft); }
+.colophon .copy { grid-column:1 / -1; font-family:'IBM Plex Mono',monospace; font-size:7.5pt; letter-spacing:.06em; text-transform:uppercase; color:var(--soft); }
+
+/* ---- paper ---- */
+@page { size:letter; margin:.7in .75in .8in;
+  @bottom-left { content:"poguedigitalsolutions.com/blog"; font-family:'IBM Plex Mono',monospace; font-size:7.5pt; color:var(--soft); }
+  @bottom-right { content:"Page " counter(page) " of " counter(pages); font-family:'IBM Plex Mono',monospace; font-size:7.5pt; color:var(--soft); } }
+@media print {
+  body { background:#fff; }
+  .print-bar { display:none !important; }
+  .sheet { margin:0; padding:0; max-width:none; box-shadow:none; }
+  a { color:inherit; }
+}
+</style>
+</head>
+<body>
+<div class="print-bar">
+  <a href="/blog/when-to-build-an-ai-skill" class="back-link">&larr; Back to the article</a>
+  <span class="hint">Tip: choose &ldquo;Save as PDF&rdquo; as the printer to keep a digital copy.</span>
+  <button type="button" onclick="window.print()"><svg class="print-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/><circle cx="18" cy="12" r=".6" fill="currentColor" stroke="none"/></svg><span>Print or Save as PDF</span></button>
+</div>
+<main class="sheet">
+  <header class="letterhead">
+    <img src="/img/print-header.png" alt="Pogue Digital Solutions, LLC. Strategy, Systems, Solutions. Strategic thinking. Smarter systems. Measurable results.">
+    <a class="site" href="https://poguedigitalsolutions.com/blog/">poguedigitalsolutions.com/blog</a>
+  </header>
+  <span class="eyebrow">AI and Automation</span>
+  <h1>When Should You Build an AI Skill Instead of a Prompt?</h1>
+  <p class="dek">How to tell when a task deserves an AI skill, when a prompt is enough, what to do when a skill grows too big, and the two checks to put in every one.</p>
+  <div class="byline">By <strong>John M Pogue</strong> &middot; Published December 24, 2026 &middot; 6 min read</div>
+  <article class="body">
+<p>Gregory Zimmerman, a fellow member of the AI Advantage Club, asked such a wonderful question that it needed its own blog post: how do the rest of us decide when an AI skill is worth building, and when to put it to work? Gregory broke it into six parts, and this post works through all of them.</p>
+<p class="lede" id="short-answer"><strong>The short answer:</strong> An AI skill is a saved set of instructions that a tool like Claude or ChatGPT can use every time a certain job comes up. Build one when you do the same task many times a day and it slows you down. Use a prompt for a one-off. Then put a fact check in every skill, and read everything before it goes out under your name.</p>
+<h2 id="what-is-an-ai-skill-and-how-is-it-different-from-a-prompt">What is an AI skill, and how is it different from a prompt?</h2>
+<p>A prompt is what you type for one job. A skill is written once, saved, and used again each time that job comes back.</p>
+<p>Think about cooking. Talking a friend through dinner over the phone is a prompt. The recipe card on the refrigerator is a skill. Anyone can pick up the card and make the same dinner again.</p>
+<p>Claude and ChatGPT both have skills as of December 2026. (Claude made them first, and ChatGPT followed.) Anthropic, the company that makes Claude, defines skills as "folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks." The same page puts it more simply: "Skills teach Claude how to complete specific tasks in a repeatable way."</p>
+<p>Most of a skill is plain writing: a name, a short description of when to use it, and the steps. If you can write directions for a new employee, you can write a skill.</p>
+<p>Clear directions still matter. If your AI keeps guessing at what you mean, start with <a href="https://poguedigitalsolutions.com/blog/how-to-write-a-better-ai-prompt">how to write a better AI prompt</a><sup class="ref">[1]</sup>.</p>
+<h2 id="when-should-you-build-an-ai-skill-instead-of-using-a-prompt">When should you build an AI skill instead of using a prompt?</h2>
+<p>Build a skill when you notice you're doing the same task many times in a day and handing it off would clear a bottleneck. A bottleneck is the spot where work piles up and waits.</p>
+<ul>
+<li><strong>Build a skill</strong> when the task keeps coming back and slows down everything behind it.</li>
+<li><strong>Use a prompt</strong> when it's a one-off.</li>
+</ul>
+<p>If you can't name your bottleneck yet, <a href="https://poguedigitalsolutions.com/blog/whats-your-bottleneck-can-ai-be-the-solution">this post will help you find it</a><sup class="ref">[2]</sup>. If you have a long list of repeat tasks, here is <a href="https://poguedigitalsolutions.com/blog/what-should-a-small-business-automate-first">how to pick the first one to automate</a><sup class="ref">[3]</sup>.</p>
+<h2 id="which-ai-skill-ideas-are-worth-building">Which AI skill ideas are worth building?</h2>
+<p>Start with the ones that solve a problem you have. I love to be inspired and say "what if," so I run each idea through one question: if I have this problem, would someone else have it too?</p>
+<p>When the answer is yes, the skill could help more people than you. Skill building can be a fun side hustle, too. Look at the sales funnels for AI, the pages and emails that lead you toward buying something. The ones I see are selling skills and prompts. PromptBase, an online marketplace for AI prompts, also lists skills for Claude and ChatGPT as of December 2026.</p>
+<p>That tells you people are selling them. It doesn't tell you what you would earn. Solve your own problem first, and you have something useful even if you never sell a copy.</p>
+<h2 id="do-you-need-to-research-an-ai-skill-before-you-build-it">Do you need to research an AI skill before you build it?</h2>
+<p>I don't. Curiosity is my superpower, so I play "what if" and build the skill from scratch, the way I work. If it's good, I keep it.</p>
+<p>If you would rather start with a skill someone else made, be careful where you get it. Anthropic recommends installing skills only from sources you trust, because a skill can carry computer code along with its instructions.</p>
+<h2 id="what-should-you-do-when-an-ai-skill-gets-too-big">What should you do when an AI skill gets too big?</h2>
+<p>Split it. My biggest skill taught me that.</p>
+<p>It started as a blog post creator for my website. I wanted people to find my posts through Search Engine Optimization (SEO), which helps a page show up in search. I also wanted Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO), which help AI tools find a page and use it in their answers.</p>
+<p>Then I kept adding to it. It wrote the prompts I take to an image generator. It walked each post through Google indexing, which is how a page gets into Google's search results. It covered reposting to other sites with links back to my blog, and then social media. The order counted, too. The post goes on my blog first and gets indexed by Google. Only then do the LinkedIn version, the teasers, Substack, Writing.io, and the other outlets go out.</p>
+<p>My little blog helper had turned into a monster. Claude said I needed to split it so it would run smoother, so I did. One skill now covers how I write an article. Another covers how I publish it.</p>
+<p>That advice matches what Anthropic tells skill builders. Its guide says to keep a skill's main instruction file under 500 lines and to split the content into separate files when it runs longer.</p>
+<h2 id="when-should-an-ai-skill-run-on-its-own">When should an AI skill run on its own?</h2>
+<p>Let it run on its own when you're not there to start it.</p>
+<p>You can always ask for a skill by name. Claude and ChatGPT can also pick one for you. They read the short description on each skill and use the one that fits your request. An AI agent, which is AI that works through the steps of a job for you, can turn on a skill the same way when the job calls for it.</p>
+<p>A skill still needs something to set it off. That can be you, an agent, or a schedule. As of December 2026, the scheduled tasks in Claude's Cowork can use your skills, and they can run while your computer is asleep.</p>
+<p>I hold one line on anything that runs without me: <a href="https://poguedigitalsolutions.com/blog/why-i-named-my-ai-assistant-ms-moneypenny">nothing goes out without my yes</a><sup class="ref">[4]</sup>.</p>
+<h2 id="is-your-ai-skill-helping-or-is-it-extra-steps">Is your AI skill helping, or is it extra steps?</h2>
+<p>Extra steps mean extra time, and whether that time is worth it is your judgment call. The more important question is how many tokens the skill uses and which AI model you run it on.</p>
+<p>A token is a small chunk of text, often a word or part of a word. AI companies use tokens to measure how much the AI reads and writes.</p>
+<ul>
+<li><strong>Tokens:</strong> Claude loads only the name and description of each skill at the start. The full instructions load when the skill is needed, and from then on they take up room in the conversation. A shorter skill leaves more room for your work.</li>
+<li><strong>Model:</strong> Bigger models cost more to run. On Anthropic's price list for developers, as of December 2026, having Claude Haiku read a million tokens costs $0.10 (for requests of up to 100,000 tokens). On Claude Sonnet, it costs $2. If you pay for a monthly Claude plan, the model you choose and the length of your conversations affect how fast you reach your usage limit.</li>
+</ul>
+<p>Anthropic suggests a simple test. Run the job without the skill, then run it with the skill, and compare the two. Try it on every model you plan to use, since a smaller model may need more detailed directions.</p>
+<h2 id="what-should-every-ai-skill-include">What should every AI skill include?</h2>
+<p>Put two checks in every skill: a fact check and your own approval.</p>
+<p><strong>A fact check reduces hallucinations.</strong> A hallucination is when AI states something false as if it were true. In a study published in 2024, researchers from Meta AI and ETH Zurich had an AI model write a draft, come up with questions to check that draft, and answer them before giving its final answer. On one test that asked for lists, the average number of wrong answers fell from 2.95 to 0.68. The model gave fewer right answers, too, and the researchers said the method does not remove every mistake. So have your skill check names, numbers, dates, and quotes against a source you can open yourself.</p>
+<p><strong>Your approval protects your name.</strong> Make sure nothing goes out under your name that could hurt your personal brand. A skill does the same job over and over, so a mistake you miss once can show up every time. Read it before it goes out.</p>
+<h2 id="start-with-your-own-bottleneck">Start with your own bottleneck</h2>
+<p>Think about the task you keep repeating. Write down the steps the way you do them, add the fact check, and try it. If it's good, keep it. If it grows into a monster, split it.</p>
+<p>What bottleneck slows you down the most? Tell me in the comments below.</p>
+<h2 id="references">References</h2>
+<ul>
+<li>Anthropic, <a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills">"Equipping Agents for the Real World With Agent Skills"</a><sup class="ref">[5]</sup> (October 16, 2025).</li>
+<li>Anthropic, <a href="https://claude.com/resources/articles/skills">"Introducing Agent Skills"</a><sup class="ref">[6]</sup> (October 16, 2025). Source for when Claude got skills.</li>
+<li>Anthropic, <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices">"Skill Authoring Best Practices"</a><sup class="ref">[7]</sup>, Claude Platform Docs. Source for the 500-line limit, how skills load, and the with-and-without test.</li>
+<li>Anthropic, <a href="https://support.claude.com/en/articles/12512176-what-are-skills">"What Are Skills?"</a><sup class="ref">[8]</sup>, Claude Help Center. Source for the definition of a skill.</li>
+<li>Anthropic, <a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork">"Schedule Recurring Tasks in Claude Cowork"</a><sup class="ref">[9]</sup>, Claude Help Center.</li>
+<li>Anthropic, <a href="https://platform.claude.com/docs/en/about-claude/pricing">"Pricing"</a><sup class="ref">[10]</sup>, Claude Platform Docs (checked December 24, 2026).</li>
+<li>Anthropic, <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work">"How Do Usage and Length Limits Work?"</a><sup class="ref">[11]</sup>, Claude Help Center.</li>
+<li>Anthropic, <a href="https://platform.claude.com/docs/en/about-claude/glossary">"Glossary"</a><sup class="ref">[12]</sup>, Claude Platform Docs. Source for the definition of a token.</li>
+<li>OpenAI, <a href="https://help.openai.com/en/articles/10128477">"ChatGPT Enterprise &amp; Edu Release Notes"</a><sup class="ref">[13]</sup>, OpenAI Help Center. The March 6, 2026 entry introduces skills in ChatGPT as a beta.</li>
+<li>OpenAI, <a href="https://openai.com/academy/skills">"Using Skills"</a><sup class="ref">[14]</sup>, OpenAI Academy. Source for how ChatGPT picks a skill.</li>
+<li>Shehzaad Dhuliawala and colleagues, <a href="https://aclanthology.org/2024.findings-acl.212">"Chain-of-Verification Reduces Hallucination in Large Language Models"</a><sup class="ref">[15]</sup>, <em>Findings of the Association for Computational Linguistics</em> (2024). Source for the drop from 2.95 to 0.68.</li>
+<li>PromptBase, <a href="https://promptbase.com/">marketplace home page</a><sup class="ref">[16]</sup> (checked December 24, 2026).</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<p><em>Some links in this article are affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</em></p>
+<ul>
+<li><a href="https://link.amazon/B0cFnyklc" target="_blank" rel="sponsored nofollow noopener"><em>Co-Intelligence: Living and Working with AI</em></a><sup class="ref">[17]</sup> by Ethan Mollick. A practical guide to working alongside AI like a coworker, written for people who use it every day.</li>
+<li><em>The Checklist Manifesto: How to Get Things Right</em> by Atul Gawande. A surgeon shows how a simple written checklist helps experts avoid serious mistakes, in the operating room, in the cockpit, and in business.</li>
+</ul>
+  </article>
+  
+  <section class="endnotes"><h2>Links in this article</h2><ol><li>https://poguedigitalsolutions.com/blog/how-to-write-a-better-ai-prompt</li><li>https://poguedigitalsolutions.com/blog/whats-your-bottleneck-can-ai-be-the-solution</li><li>https://poguedigitalsolutions.com/blog/what-should-a-small-business-automate-first</li><li>https://poguedigitalsolutions.com/blog/why-i-named-my-ai-assistant-ms-moneypenny</li><li>https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills</li><li>https://claude.com/resources/articles/skills</li><li>https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices</li><li>https://support.claude.com/en/articles/12512176-what-are-skills</li><li>https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork</li><li>https://platform.claude.com/docs/en/about-claude/pricing</li><li>https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work</li><li>https://platform.claude.com/docs/en/about-claude/glossary</li><li>https://help.openai.com/en/articles/10128477</li><li>https://openai.com/academy/skills</li><li>https://aclanthology.org/2024.findings-acl.212</li><li>https://promptbase.com/</li><li>https://link.amazon/B0cFnyklc</li></ol></section>
+  <footer class="colophon">
+    <p class="bio"><strong>John M Pogue</strong> is the Founder and Creative Strategist of Pogue Digital Solutions, LLC in Conroe, Texas. Navy veteran and former Hospital Corpsman with an M.S. in Digital Marketing from Full Sail University.</p>
+    <div class="subscribe-qr">
+      <img src="/img/qr-subscribe.svg" alt="QR code to sign up for new articles by email at poguedigitalsolutions.com/subscribe">
+      <p><strong>Get new articles by email</strong>Scan the code with your phone camera to sign up for updates.<br><span class="u">poguedigitalsolutions.com/subscribe</span></p>
+    </div>
+    <div class="url">Read online, comment, or share: https://poguedigitalsolutions.com/blog/when-to-build-an-ai-skill</div>
+    <div class="copy">&copy; 2026 Pogue Digital Solutions, LLC &middot; Conroe, TX</div>
+  </footer>
+</main>
+<script>
+document.querySelector(".back-link").addEventListener("click", e => {
+  let fromSite = false;
+  try { fromSite = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (_) {}
+  if (fromSite && history.length > 1) { e.preventDefault(); history.back(); }
+});
+if (new URLSearchParams(location.search).has("print")) window.addEventListener("load", () => setTimeout(() => window.print(), 400));</script>
+</body>
+</html>

@@ -6,7 +6,16 @@
   <atom:link href="https://poguedigitalsolutions.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles by John M Pogue on brand voice, AI adoption, automation, and capturing founder knowledge.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>When Should You Build an AI Skill Instead of a Prompt?</title>
+    <link>https://poguedigitalsolutions.com/blog/when-to-build-an-ai-skill</link>
+    <guid isPermaLink="true">https://poguedigitalsolutions.com/blog/when-to-build-an-ai-skill</guid>
+    <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+    <category>AI and Automation</category>
+    <dc:creator>John M Pogue</dc:creator>
+    <description>How to tell when a task deserves an AI skill, when a prompt is enough, what to do when a skill grows too big, and the two checks to put in every one.</description>
+  </item>
   <item>
     <title>Build Your Why: How to Stay Motivated When the Work Gets Hard</title>
     <link>https://poguedigitalsolutions.com/blog/build-your-why</link>
