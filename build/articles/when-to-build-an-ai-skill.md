@@ -117,4 +117,4 @@ What bottleneck slows you down the most? Tell me in the comments below.
 *Some links in this article are affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.*
 
 - [*Co-Intelligence: Living and Working with AI*](https://link.amazon/B0cFnyklc) by Ethan Mollick. A practical guide to working alongside AI like a coworker, written for people who use it every day.
-- *The Checklist Manifesto: How to Get Things Right* by Atul Gawande. A surgeon shows how a simple written checklist helps experts avoid serious mistakes, in the operating room, in the cockpit, and in business.
+- [*The Checklist Manifesto: How to Get Things Right*](https://link.amazon/B01Ee0aH0) by Atul Gawande. A surgeon shows how a simple written checklist helps experts avoid serious mistakes, in the operating room, in the cockpit, and in business.
