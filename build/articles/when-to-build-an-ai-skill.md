@@ -8,9 +8,13 @@ category: AI and Automation
 reading_time: 6 min
 keywords: AI skill vs prompt, when to create an AI skill, what is an AI skill, Claude skills, ChatGPT skills, AI hallucinations, AI automation
 source: https://www.linkedin.com/pulse/when-should-you-build-ai-skill-instead-prompt-john-m-pogue-ff28c
+image: img/john-m-pogue-when-to-build-an-ai-skill-social.jpg
+image_alt: Article banner for 'When Should You Build an AI Skill Instead of a Prompt?' by John M Pogue. The line under the title reads: Build one for repeat tasks. Use a prompt for a one-off. A notebook checklist reads: Build a Skill?, Use a Prompt?, Split It?, Fact Check, My Approval. It sits on a wooden desk with an anchor mug, a compass, and a laptop showing an arrow from a one-off prompt to a repeatable AI skill. PogueDigitalSolutions.com
 ---
 
 # When Should You Build an AI Skill Instead of a Prompt?
+
+<p><img src="/img/john-m-pogue-when-to-build-an-ai-skill-banner.jpg" alt="Article banner for 'When Should You Build an AI Skill Instead of a Prompt?' by John M Pogue. The line under the title reads: Build one for repeat tasks. Use a prompt for a one-off. A notebook checklist reads: Build a Skill?, Use a Prompt?, Split It?, Fact Check, My Approval. It sits on a wooden desk with an anchor mug, a compass, and a laptop showing an arrow from a one-off prompt to a repeatable AI skill. PogueDigitalSolutions.com" width="1920" height="1080" style="display:block; width:100%; height:auto; border-radius:14px;"></p>
 
 Gregory Zimmerman, a fellow member of the AI Advantage Club, asked such a wonderful question that it needed its own blog post: how do the rest of us decide when an AI skill is worth building, and when to put it to work? Gregory broke it into six parts, and this post works through all of them.
 

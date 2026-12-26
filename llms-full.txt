@@ -24,6 +24,8 @@ Source: https://poguedigitalsolutions.com. Author of all articles: John M Pogue.
 URL: https://poguedigitalsolutions.com/blog/when-to-build-an-ai-skill
 Published: 2026-12-24  Updated: 2026-12-24  Topic: AI and Automation
 
+<p><img src="/img/john-m-pogue-when-to-build-an-ai-skill-banner.jpg" alt="Article banner for 'When Should You Build an AI Skill Instead of a Prompt?' by John M Pogue. The line under the title reads: Build one for repeat tasks. Use a prompt for a one-off. A notebook checklist reads: Build a Skill?, Use a Prompt?, Split It?, Fact Check, My Approval. It sits on a wooden desk with an anchor mug, a compass, and a laptop showing an arrow from a one-off prompt to a repeatable AI skill. PogueDigitalSolutions.com" width="1920" height="1080" style="display:block; width:100%; height:auto; border-radius:14px;"></p>
+
 Gregory Zimmerman, a fellow member of the AI Advantage Club, asked such a wonderful question that it needed its own blog post: how do the rest of us decide when an AI skill is worth building, and when to put it to work? Gregory broke it into six parts, and this post works through all of them.
 
 **The short answer:** An AI skill is a saved set of instructions that a tool like Claude or ChatGPT can use every time a certain job comes up. Build one when you do the same task many times a day and it slows you down. Use a prompt for a one-off. Then put a fact check in every skill, and read everything before it goes out under your name.
